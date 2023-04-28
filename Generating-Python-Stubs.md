@@ -18,3 +18,4 @@
     ```
   - output: https://github.com/EOX-A/Fiona/tree/types-runtime-monkeytype/typings
 * pyannotate by Guido van Rossum, latest release Sept. 2019 https://pypi.org/project/pyannotate/
+  - `pyannotate` cannot create stubs, only inline type annotations. Therefore it is out-of-scope for now.
