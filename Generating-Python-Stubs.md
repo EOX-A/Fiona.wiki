@@ -16,6 +16,6 @@
     mkdir typings && cd typings && MONKEYTYPE_TRACE_MODULES=fiona pytest --monkeytype-output=monkeytype.sqlite3 ..
     mkdir -p fiona/fio && monkeytype list-modules | xargs -I {} sh -c 'monkeytype stub "$1" > "$(echo $1 | tr '.' '/').pyi"' -- {}
     ```
-  - output: https://github.com/EOX-A/Fiona/tree/types-runtime-monkeytype/typings
+  - output: https://github.com/EOX-A/Fiona/tree/types-runtime-monkeytype/fiona
 * pyannotate by Guido van Rossum, latest release Sept. 2019 https://pypi.org/project/pyannotate/
   - `pyannotate` cannot create stubs, only inline type annotations. Therefore it is out-of-scope for now.
